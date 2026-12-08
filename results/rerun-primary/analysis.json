@@ -1,0 +1,26 @@
+{
+ "n_base": 13,
+ "n_tuned": 11,
+ "mean_rescue_base": 1.0767692307692307,
+ "mean_rescue_tuned": 1.867727272727273,
+ "diff_base_minus_tuned": -0.7909580419580422,
+ "p_one_sided_greater": 0.9942502874856257,
+ "p_one_sided_less": 0.005799710014499275,
+ "ci95": [
+  -1.3675174825174825,
+  -0.2231678321678321
+ ],
+ "verdict": "inconclusive",
+ "mechanism_spearman_unparsed_vs_rescue": 0.9565217391304348,
+ "mechanism_pass": true,
+ "mean_unparsed_base": 10.330538461538461,
+ "mean_unparsed_tuned": 14.343545454545454,
+ "excluded": [
+  "Llama-3-70B-Instruct"
+ ],
+ "table2_n": 11,
+ "kendall_paper_vs_table2": 0.9636363636363636,
+ "max_abs_gap_paper_vs_table2": 3.6970000000000027,
+ "swaps_strict_vs_code_l2": 4,
+ "pairs_table2": 55
+}

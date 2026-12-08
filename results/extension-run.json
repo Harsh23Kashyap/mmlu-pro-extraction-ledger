@@ -1,0 +1,44 @@
+{
+ "ran": true,
+ "command": "cd ../../toolkit && python3 -m prt heavy -- python3 -c '<run_with_receipt([\"python3\", \"<pkg>/scripts/run_primary.py\", \"<pkg>/results/primary-2\"], \"<pkg>/results/primary-2-receipt.json.gz\", timeout=21600)>'",
+ "started": "2026-12-05T21:00:27+0530",
+ "finished": "2026-12-05T21:41:47+0530",
+ "exit_code": 0,
+ "outputs": [
+  "results/primary-2/scores.json",
+  "results/primary-2/analysis.json",
+  "results/primary-2/progress.jsonl",
+  "results/primary-2-receipt.json.gz"
+ ],
+ "receipts": 2,
+ "attempts": [
+  {
+   "attempt": 1,
+   "run_dir": "results/primary",
+   "receipt": "results/primary-receipt.json.gz",
+   "started": "2026-12-05T19:58:51+0530",
+   "finished": "2026-12-05T20:59:53+0530",
+   "result": "killed by the 3000 s wrapper timeout after 18 of 25 models; no scores; kept, not used",
+   "amendment": "AMENDMENT-1.md"
+  },
+  {
+   "attempt": 2,
+   "run_dir": "results/primary-2",
+   "receipt": "results/primary-2-receipt.json.gz",
+   "seconds": 2479.977,
+   "result": "completed, exit 0"
+  }
+ ],
+ "failure_kept": "results/primary-receipt.json.gz",
+ "primary": {
+  "diff_base_minus_tuned_pts": -0.791,
+  "target": ">= 0.8 with one-sided p < 0.05",
+  "target_met": false,
+  "verdict": "inconclusive",
+  "n_base": 13,
+  "n_tuned": 11,
+  "excluded": [
+   "Llama-3-70B-Instruct (12,187 unique questions, expected 12,032)"
+  ]
+ }
+}

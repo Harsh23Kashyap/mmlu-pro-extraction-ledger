@@ -1,0 +1,18 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["mmlu-pro-ledger-prefs"],
+  "steps": [
+    {"name": "select a model", "actions": [{"select": ["#model", "Gemma-7B"]}], "expect": [{"text": ["#card-a h3", "Gemma-7B"]}, {"text": ["#card-a", "33.7"]}]},
+    {"name": "switch to the strict rule", "actions": [{"click": "[data-rule=strict]"}], "expect": [{"text": ["#card-a", "counted wrong"]}]},
+    {"name": "compare with a second model", "actions": [{"select": ["#compare", "Yi-6B-Chat"]}], "expect": [{"text": ["#card-b h3", "Yi-6B-Chat"]}]},
+    {"name": "step to stage 3", "actions": [{"click": "#next"}, {"click": "#next"}, {"click": "#next"}], "expect": [{"text": ["#stage-note", "Stage 3 of 4"]}]},
+    {"name": "open the reproduction details", "actions": [{"click": "details:nth-of-type(2) summary"}], "expect": [{"visible": "details:nth-of-type(2) p"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused"]}]},
+  "colorSchemes": ["dark"],
+  "export": {"trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "minTabStops": 8
+}

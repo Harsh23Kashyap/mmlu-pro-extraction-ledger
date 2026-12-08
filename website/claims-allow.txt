@@ -1,0 +1,4 @@
+# Structural numbers: citation year, arXiv identifier, interval level
+2024
+2406.01574
+95

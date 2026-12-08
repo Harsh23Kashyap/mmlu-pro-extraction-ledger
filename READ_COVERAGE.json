@@ -1,0 +1,48 @@
+{
+  "paper": {
+    "title": "MMLU-Pro: A More Robust and Challenging Multi-Task Language Understanding Benchmark",
+    "version": "arXiv v6",
+    "url": "https://arxiv.org/abs/2406.01574v6",
+    "pdf_sha256": "e8f695db151fc8820f20c2864e6f6e27769fd94a307b7e60e211912cc9a3ef59"
+  },
+  "depth": "express",
+  "sections_read": [
+    "Abstract",
+    "1 Introduction",
+    "3 The MMLU-Pro Benchmark (3.1 Overview, 3.2 Dataset Construction Pipeline, Table 1)",
+    "4 Experimental Setup (few-shot CoT prompting, answer extraction)",
+    "5 Results and Analysis (Table 2, 5.1 to 5.3)",
+    "6 Comparison with MMLU (Table 3, Figures 4 and 5 captions and text)",
+    "7 Limitations",
+    "8 Conclusion",
+    "A.3 List of Language Models Studied",
+    "A.4 Computational Resources",
+    "A.5 Dataset Licensing"
+  ],
+  "pages_total": 24,
+  "pages_read": 10,
+  "pages_skimmed": 14,
+  "pages_read_list": [1, 2, 3, 4, 5, 6, 7, 8, 9, 17],
+  "pages_skimmed_list": [10, 11, 12, 13, 14, 15, 16, 18, 19, 20, 21, 22, 23, 24],
+  "figures_total": 5,
+  "figures_inspected": ["Figure 1 (abs.png, viewed as image)"],
+  "code": {
+    "repo": "https://github.com/TIGER-AI-Lab/MMLU-Pro",
+    "commit": "f418b116db00b065c2aea046518d8fcf74d39872",
+    "license": "Apache-2.0",
+    "files_read": [
+      {"path": "compute_accuracy.py", "lines": 77},
+      {"path": "evaluate_from_api.py (extract_answer, extract_again, extract_final, random fallback in update_result, lines 186 to 262)", "lines": 77}
+    ]
+  },
+  "excluded": [
+    {"path": "evaluate_from_api.py (API client and request loop)", "reason": "generation path; not reproduced, no API calls"},
+    {"path": "scripts/", "reason": "GPU and API launch scripts; not on the reproduced path"},
+    {"path": "Appendix A.1, A.2, A.6 (pages 13 to 16, 18 to 24)", "reason": "construction details, prompt examples and error-analysis cases; skimmed only"}
+  ],
+  "open_questions": [
+    "compute_accuracy.py reads e['model_outputs'] but the released GPT-4o file uses 'response' and 'pred'; which scoring produced each Table 2 number?",
+    "Stored GPT-4o predictions give 72.07% against 72.6% in Table 2; 571 of 12,032 responses do not match the first regex. Does the random fallback explain the gap? Note two fallbacks differ: compute_accuracy.py draws from 10 letters, evaluate_from_api.py draws an index over len(options), and compute_accuracy.py reports a level-1 score (first regex only) and a level-2 score (all three regexes, the third being the last standalone letter A to J).",
+    "Table 2 lists 34 models; only part of them have a released prediction file. Which rows can be recomputed?"
+  ]
+}

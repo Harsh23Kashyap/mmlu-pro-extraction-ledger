@@ -1,0 +1,38 @@
+{
+ "label": "clean rerun",
+ "environment": "same interpreter and locked environment as the primary run (no new environment build); PYTHONDONTWRITEBYTECODE=1, PYTHONPYCACHEPREFIX set to an empty directory so no existing bytecode is read, PYTHONNOUSERSITE=1, python3 -B; fresh output directory results/rerun-primary",
+ "commands": [
+  "cd ../../toolkit && python3 -m prt heavy -- env PYTHONDONTWRITEBYTECODE=1 PYTHONPYCACHEPREFIX=/tmp/s220-nopyc PYTHONNOUSERSITE=1 python3 -B ./scripts/run_primary.py ./results/rerun-primary",
+  "python3 -B validate/compare_rerun.py"
+ ],
+ "methods_rerun": [
+  "strict (control)",
+  "paper",
+  "code_l2",
+  "code_l2_optcount",
+  "primary analysis",
+  "secondary measures"
+ ],
+ "inputs": {
+  "results/primary-2/scores.json": "ddf62fd7e79f0c47957f54d7d13d06624e94f0397601c494e3a27f9cfedcbde7",
+  "results/primary-2/analysis.json": "3a20ce8d69385b86a017e83d8014893d2f9a1f48cb1349d97129c99795415cda",
+  "results/rerun-primary/scores.json": "ddf62fd7e79f0c47957f54d7d13d06624e94f0397601c494e3a27f9cfedcbde7",
+  "results/rerun-primary/analysis.json": "3a20ce8d69385b86a017e83d8014893d2f9a1f48cb1349d97129c99795415cda"
+ },
+ "compared": [
+  "results/*/scores.json: every field of every model record",
+  "results/*/analysis.json: every field",
+  "progress.jsonl: model order"
+ ],
+ "n_fields_compared": 1396,
+ "excluded_fields": [
+  "progress.jsonl timestamps (t)",
+  "wall time"
+ ],
+ "tolerances": {
+  "analysis.json:diff_base_minus_tuned": 1e-09,
+  "all other fields": "exact"
+ },
+ "matched": true,
+ "differences": []
+}

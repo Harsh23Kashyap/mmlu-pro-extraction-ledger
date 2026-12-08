@@ -1,0 +1,210 @@
+{
+ "label": "released-output replay",
+ "slice": "development",
+ "models": [
+  {
+   "model": "GPT-4o",
+   "file": "model_outputs_gpt4o(2024-05-13)_5shots.zip",
+   "file_sha256": "5f5309a3bcdd2abe6d9af3f6925497d6660149c12690154baac3562fc04d9d73",
+   "group": "tuned",
+   "reported_pct": 72.6,
+   "n_rows": 12032,
+   "stored_pred_pct": 72.066,
+   "paper": {
+    "rule": "paper",
+    "n": 12032,
+    "correct": 8727,
+    "accuracy_pct": 72.532,
+    "stage_counts": {
+     "first": 11461,
+     "second": 1,
+     "last_letter": 0,
+     "none": 570
+    },
+    "stage_correct": {
+     "first": 8671,
+     "second": 1,
+     "last_letter": 0,
+     "none": 55
+    }
+   },
+   "code_l2": {
+    "rule": "code_l2",
+    "n": 12032,
+    "correct": 8915,
+    "accuracy_pct": 74.094,
+    "stage_counts": {
+     "first": 11461,
+     "second": 1,
+     "last_letter": 491,
+     "none": 79
+    },
+    "stage_correct": {
+     "first": 8671,
+     "second": 1,
+     "last_letter": 237,
+     "none": 6
+    }
+   },
+   "strict": {
+    "rule": "strict",
+    "n": 12032,
+    "correct": 8672,
+    "accuracy_pct": 72.074,
+    "stage_counts": {
+     "first": 11461,
+     "second": 1,
+     "last_letter": 0,
+     "none": 570
+    },
+    "stage_correct": {
+     "first": 8671,
+     "second": 1,
+     "last_letter": 0,
+     "none": 0
+    }
+   },
+   "paper_minus_reported": -0.068
+  },
+  {
+   "model": "Llama-3-8B-Instruct",
+   "file": "model_outputs_Meta-Llama-3-8B-Instruct_5shots.zip",
+   "file_sha256": "981b7216dd9075d86a832ac6900e2a0e6a6c9d16b278f03949fd149e0f9e7db8",
+   "group": "tuned",
+   "reported_pct": 41.0,
+   "n_rows": 12032,
+   "stored_pred_pct": 40.118,
+   "paper": {
+    "rule": "paper",
+    "n": 12032,
+    "correct": 4909,
+    "accuracy_pct": 40.8,
+    "stage_counts": {
+     "first": 11141,
+     "second": 0,
+     "last_letter": 0,
+     "none": 891
+    },
+    "stage_correct": {
+     "first": 4827,
+     "second": 0,
+     "last_letter": 0,
+     "none": 82
+    }
+   },
+   "code_l2": {
+    "rule": "code_l2",
+    "n": 12032,
+    "correct": 4898,
+    "accuracy_pct": 40.708,
+    "stage_counts": {
+     "first": 11141,
+     "second": 0,
+     "last_letter": 410,
+     "none": 481
+    },
+    "stage_correct": {
+     "first": 4827,
+     "second": 0,
+     "last_letter": 38,
+     "none": 33
+    }
+   },
+   "strict": {
+    "rule": "strict",
+    "n": 12032,
+    "correct": 4827,
+    "accuracy_pct": 40.118,
+    "stage_counts": {
+     "first": 11141,
+     "second": 0,
+     "last_letter": 0,
+     "none": 891
+    },
+    "stage_correct": {
+     "first": 4827,
+     "second": 0,
+     "last_letter": 0,
+     "none": 0
+    }
+   },
+   "paper_minus_reported": -0.2
+  },
+  {
+   "model": "Llama-3-8B",
+   "file": "model_outputs_Meta-Llama-3-8B_5shots.zip",
+   "file_sha256": "e295f4844082081e8721d9c45bfff17ef1324e92ff0ae05d2c3057e3928a6b0e",
+   "group": "base",
+   "reported_pct": 35.4,
+   "n_rows": 12032,
+   "stored_pred_pct": 34.176,
+   "paper": {
+    "rule": "paper",
+    "n": 12032,
+    "correct": 4237,
+    "accuracy_pct": 35.214,
+    "stage_counts": {
+     "first": 10742,
+     "second": 0,
+     "last_letter": 0,
+     "none": 1290
+    },
+    "stage_correct": {
+     "first": 4112,
+     "second": 0,
+     "last_letter": 0,
+     "none": 125
+    }
+   },
+   "code_l2": {
+    "rule": "code_l2",
+    "n": 12032,
+    "correct": 4243,
+    "accuracy_pct": 35.264,
+    "stage_counts": {
+     "first": 10742,
+     "second": 0,
+     "last_letter": 349,
+     "none": 941
+    },
+    "stage_correct": {
+     "first": 4112,
+     "second": 0,
+     "last_letter": 30,
+     "none": 101
+    }
+   },
+   "strict": {
+    "rule": "strict",
+    "n": 12032,
+    "correct": 4112,
+    "accuracy_pct": 34.176,
+    "stage_counts": {
+     "first": 10742,
+     "second": 0,
+     "last_letter": 0,
+     "none": 1290
+    },
+    "stage_correct": {
+     "first": 4112,
+     "second": 0,
+     "last_letter": 0,
+     "none": 0
+    }
+   },
+   "paper_minus_reported": -0.186
+  }
+ ],
+ "ordering_ours": [
+  "GPT-4o",
+  "Llama-3-8B-Instruct",
+  "Llama-3-8B"
+ ],
+ "ordering_reported": [
+  "GPT-4o",
+  "Llama-3-8B-Instruct",
+  "Llama-3-8B"
+ ],
+ "ordering_match": true,
+ "max_abs_gap_pct": 0.2
+}

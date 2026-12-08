@@ -1,0 +1,1704 @@
+{
+ "validator": "validate/validate_primary.py",
+ "inputs": {
+  "results/primary-2/scores.json": "ddf62fd7e79f0c47957f54d7d13d06624e94f0397601c494e3a27f9cfedcbde7",
+  "results/primary-2/analysis.json": "3a20ce8d69385b86a017e83d8014893d2f9a1f48cb1349d97129c99795415cda",
+  "PROTOCOL.md": "7ff9cfe3e48ff97ca5c86e23542570c7092e69417b59e2a1494864f44031dfec"
+ },
+ "passed": true,
+ "n_checks": 308,
+ "n_failed": 0,
+ "checks": [
+  {
+   "name": "model_outputs_Meta-Llama-3-70B-Instruct_5shots.zip: sha256 matches environment/inputs.sha256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "model_outputs_Phi-3-mini-4k-instruct_5shots.zip: sha256 matches environment/inputs.sha256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "model_outputs_Mixtral-8x7B-Instruct-v0.1_5shots.zip: sha256 matches environment/inputs.sha256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "model_outputs_Qwen1.5-72B-Chat_5shots.zip: sha256 matches environment/inputs.sha256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "model_outputs_c4ai-command-r-v01_5shots.zip: sha256 matches environment/inputs.sha256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "model_outputs_Meta-Llama-3-70B_5shots.zip: sha256 matches environment/inputs.sha256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "model_outputs_Qwen1.5-110B_5shots.zip: sha256 matches environment/inputs.sha256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "model_outputs_Yi-34B_5shots.zip: sha256 matches environment/inputs.sha256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "model_outputs_Mixtral-8x7B-v0.1_5shots.zip: sha256 matches environment/inputs.sha256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "model_outputs_Llama-2-70b-hf_5shots.zip: sha256 matches environment/inputs.sha256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "model_outputs_gemma-7b_5shots.zip: sha256 matches environment/inputs.sha256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "model_outputs_Mistral-7B-v0.1_5shots.zip: sha256 matches environment/inputs.sha256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "model_outputs_Meta-Llama-3_1-70B_5shots.zip: sha256 matches environment/inputs.sha256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "model_outputs_Meta-Llama-3_1-8B_5shots.zip: sha256 matches environment/inputs.sha256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "model_outputs_Llama-2-7b-hf_5shots.zip: sha256 matches environment/inputs.sha256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "model_outputs_Llama-2-13b-hf_5shots.zip: sha256 matches environment/inputs.sha256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "model_outputs_Mistral-7B-v0.2-hf_5shots.zip: sha256 matches environment/inputs.sha256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "model_outputs_Yi-6B_5shots.zip: sha256 matches environment/inputs.sha256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "model_outputs_Meta-Llama-3_1-70B-Instruct_5shots.zip: sha256 matches environment/inputs.sha256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "model_outputs_Meta-Llama-3_1-8B-Instruct_5shots.zip: sha256 matches environment/inputs.sha256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "model_outputs_Mistral-7B-Instruct-v0.1_5shots.zip: sha256 matches environment/inputs.sha256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "model_outputs_Mistral-7B-Instruct-v0.2_5shots.zip: sha256 matches environment/inputs.sha256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "model_outputs_Qwen1.5-7B-Chat_5shots.zip: sha256 matches environment/inputs.sha256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "model_outputs_Qwen1.5-14B-Chat_5shots.zip: sha256 matches environment/inputs.sha256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "model_outputs_Yi-6b-Chat_5shots.zip: sha256 matches environment/inputs.sha256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort membership and order match the frozen table",
+   "ok": true,
+   "detail": "25 records vs 25 frozen"
+  },
+  {
+   "name": "Llama-3-70B-Instruct: file and sha256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Llama-3-70B-Instruct: group label from name rule",
+   "ok": true,
+   "detail": "tuned"
+  },
+  {
+   "name": "Llama-3-70B-Instruct: reported value",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Llama-3-70B-Instruct: n_raw and n_unique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Llama-3-70B-Instruct: exclusion split",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Phi-3-mini-4k-instruct: file and sha256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Phi-3-mini-4k-instruct: group label from name rule",
+   "ok": true,
+   "detail": "tuned"
+  },
+  {
+   "name": "Phi-3-mini-4k-instruct: reported value",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Phi-3-mini-4k-instruct: n_raw and n_unique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Phi-3-mini-4k-instruct: exclusion split",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Phi-3-mini-4k-instruct: strict counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 4992, \"validator\": 4992}"
+  },
+  {
+   "name": "Phi-3-mini-4k-instruct: paper counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 5193, \"validator\": 5193}"
+  },
+  {
+   "name": "Phi-3-mini-4k-instruct: code_l2 counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 5210, \"validator\": 5210}"
+  },
+  {
+   "name": "Phi-3-mini-4k-instruct: code_l2_optcount counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 5225, \"validator\": 5225}"
+  },
+  {
+   "name": "Phi-3-mini-4k-instruct: first and second stages equal across rules",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Phi-3-mini-4k-instruct: rescue_pts and unparsed_pct",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Mixtral-8x7B-Instruct-v0.1: file and sha256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Mixtral-8x7B-Instruct-v0.1: group label from name rule",
+   "ok": true,
+   "detail": "tuned"
+  },
+  {
+   "name": "Mixtral-8x7B-Instruct-v0.1: reported value",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Mixtral-8x7B-Instruct-v0.1: n_raw and n_unique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Mixtral-8x7B-Instruct-v0.1: exclusion split",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Mixtral-8x7B-Instruct-v0.1: strict counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 5040, \"validator\": 5040}"
+  },
+  {
+   "name": "Mixtral-8x7B-Instruct-v0.1: paper counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 5187, \"validator\": 5187}"
+  },
+  {
+   "name": "Mixtral-8x7B-Instruct-v0.1: code_l2 counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 5185, \"validator\": 5185}"
+  },
+  {
+   "name": "Mixtral-8x7B-Instruct-v0.1: code_l2_optcount counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 5180, \"validator\": 5180}"
+  },
+  {
+   "name": "Mixtral-8x7B-Instruct-v0.1: first and second stages equal across rules",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Mixtral-8x7B-Instruct-v0.1: rescue_pts and unparsed_pct",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Qwen1.5-72B-Chat: file and sha256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Qwen1.5-72B-Chat: group label from name rule",
+   "ok": true,
+   "detail": "tuned"
+  },
+  {
+   "name": "Qwen1.5-72B-Chat: reported value",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Qwen1.5-72B-Chat: n_raw and n_unique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Qwen1.5-72B-Chat: exclusion split",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Qwen1.5-72B-Chat: strict counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 5691, \"validator\": 5691}"
+  },
+  {
+   "name": "Qwen1.5-72B-Chat: paper counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 5884, \"validator\": 5884}"
+  },
+  {
+   "name": "Qwen1.5-72B-Chat: code_l2 counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 6010, \"validator\": 6010}"
+  },
+  {
+   "name": "Qwen1.5-72B-Chat: code_l2_optcount counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 6022, \"validator\": 6022}"
+  },
+  {
+   "name": "Qwen1.5-72B-Chat: first and second stages equal across rules",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Qwen1.5-72B-Chat: rescue_pts and unparsed_pct",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "c4ai-command-r-v01: file and sha256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "c4ai-command-r-v01: group label from name rule",
+   "ok": true,
+   "detail": "tuned"
+  },
+  {
+   "name": "c4ai-command-r-v01: reported value",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "c4ai-command-r-v01: n_raw and n_unique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "c4ai-command-r-v01: exclusion split",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "c4ai-command-r-v01: strict counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 4405, \"validator\": 4405}"
+  },
+  {
+   "name": "c4ai-command-r-v01: paper counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 4567, \"validator\": 4567}"
+  },
+  {
+   "name": "c4ai-command-r-v01: code_l2 counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 4648, \"validator\": 4648}"
+  },
+  {
+   "name": "c4ai-command-r-v01: code_l2_optcount counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 4661, \"validator\": 4661}"
+  },
+  {
+   "name": "c4ai-command-r-v01: first and second stages equal across rules",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "c4ai-command-r-v01: rescue_pts and unparsed_pct",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Llama-3-70B: file and sha256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Llama-3-70B: group label from name rule",
+   "ok": true,
+   "detail": "base"
+  },
+  {
+   "name": "Llama-3-70B: reported value",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Llama-3-70B: n_raw and n_unique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Llama-3-70B: exclusion split",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Llama-3-70B: strict counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 6258, \"validator\": 6258}"
+  },
+  {
+   "name": "Llama-3-70B: paper counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 6343, \"validator\": 6343}"
+  },
+  {
+   "name": "Llama-3-70B: code_l2 counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 6348, \"validator\": 6348}"
+  },
+  {
+   "name": "Llama-3-70B: code_l2_optcount counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 6351, \"validator\": 6351}"
+  },
+  {
+   "name": "Llama-3-70B: first and second stages equal across rules",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Llama-3-70B: rescue_pts and unparsed_pct",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Qwen1.5-110B: file and sha256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Qwen1.5-110B: group label from name rule",
+   "ok": true,
+   "detail": "base"
+  },
+  {
+   "name": "Qwen1.5-110B: reported value",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Qwen1.5-110B: n_raw and n_unique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Qwen1.5-110B: exclusion split",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Qwen1.5-110B: strict counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 5924, \"validator\": 5924}"
+  },
+  {
+   "name": "Qwen1.5-110B: paper counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 5994, \"validator\": 5994}"
+  },
+  {
+   "name": "Qwen1.5-110B: code_l2 counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 6005, \"validator\": 6005}"
+  },
+  {
+   "name": "Qwen1.5-110B: code_l2_optcount counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 6013, \"validator\": 6013}"
+  },
+  {
+   "name": "Qwen1.5-110B: first and second stages equal across rules",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Qwen1.5-110B: rescue_pts and unparsed_pct",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Yi-34B: file and sha256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Yi-34B: group label from name rule",
+   "ok": true,
+   "detail": "base"
+  },
+  {
+   "name": "Yi-34B: reported value",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Yi-34B: n_raw and n_unique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Yi-34B: exclusion split",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Yi-34B: strict counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 5063, \"validator\": 5063}"
+  },
+  {
+   "name": "Yi-34B: paper counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 5168, \"validator\": 5168}"
+  },
+  {
+   "name": "Yi-34B: code_l2 counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 5177, \"validator\": 5177}"
+  },
+  {
+   "name": "Yi-34B: code_l2_optcount counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 5196, \"validator\": 5196}"
+  },
+  {
+   "name": "Yi-34B: first and second stages equal across rules",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Yi-34B: rescue_pts and unparsed_pct",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Mixtral-8x7B-v0.1: file and sha256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Mixtral-8x7B-v0.1: group label from name rule",
+   "ok": true,
+   "detail": "base"
+  },
+  {
+   "name": "Mixtral-8x7B-v0.1: reported value",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Mixtral-8x7B-v0.1: n_raw and n_unique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Mixtral-8x7B-v0.1: exclusion split",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Mixtral-8x7B-v0.1: strict counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 4798, \"validator\": 4798}"
+  },
+  {
+   "name": "Mixtral-8x7B-v0.1: paper counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 4917, \"validator\": 4917}"
+  },
+  {
+   "name": "Mixtral-8x7B-v0.1: code_l2 counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 4926, \"validator\": 4926}"
+  },
+  {
+   "name": "Mixtral-8x7B-v0.1: code_l2_optcount counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 4929, \"validator\": 4929}"
+  },
+  {
+   "name": "Mixtral-8x7B-v0.1: first and second stages equal across rules",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Mixtral-8x7B-v0.1: rescue_pts and unparsed_pct",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Llama-2-70B: file and sha256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Llama-2-70B: group label from name rule",
+   "ok": true,
+   "detail": "base"
+  },
+  {
+   "name": "Llama-2-70B: reported value",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Llama-2-70B: n_raw and n_unique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Llama-2-70B: exclusion split",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Llama-2-70B: strict counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 4366, \"validator\": 4366}"
+  },
+  {
+   "name": "Llama-2-70B: paper counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 4513, \"validator\": 4513}"
+  },
+  {
+   "name": "Llama-2-70B: code_l2 counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 4518, \"validator\": 4518}"
+  },
+  {
+   "name": "Llama-2-70B: code_l2_optcount counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 4517, \"validator\": 4517}"
+  },
+  {
+   "name": "Llama-2-70B: first and second stages equal across rules",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Llama-2-70B: rescue_pts and unparsed_pct",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Gemma-7B: file and sha256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Gemma-7B: group label from name rule",
+   "ok": true,
+   "detail": "base"
+  },
+  {
+   "name": "Gemma-7B: reported value",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Gemma-7B: n_raw and n_unique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Gemma-7B: exclusion split",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Gemma-7B: strict counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 3893, \"validator\": 3893}"
+  },
+  {
+   "name": "Gemma-7B: paper counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 4045, \"validator\": 4045}"
+  },
+  {
+   "name": "Gemma-7B: code_l2 counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 4067, \"validator\": 4067}"
+  },
+  {
+   "name": "Gemma-7B: code_l2_optcount counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 4057, \"validator\": 4057}"
+  },
+  {
+   "name": "Gemma-7B: first and second stages equal across rules",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Gemma-7B: rescue_pts and unparsed_pct",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Mistral-7B-v0.1: file and sha256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Mistral-7B-v0.1: group label from name rule",
+   "ok": true,
+   "detail": "base"
+  },
+  {
+   "name": "Mistral-7B-v0.1: reported value",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Mistral-7B-v0.1: n_raw and n_unique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Mistral-7B-v0.1: exclusion split",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Mistral-7B-v0.1: strict counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 3582, \"validator\": 3582}"
+  },
+  {
+   "name": "Mistral-7B-v0.1: paper counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 3723, \"validator\": 3723}"
+  },
+  {
+   "name": "Mistral-7B-v0.1: code_l2 counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 3724, \"validator\": 3724}"
+  },
+  {
+   "name": "Mistral-7B-v0.1: code_l2_optcount counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 3723, \"validator\": 3723}"
+  },
+  {
+   "name": "Mistral-7B-v0.1: first and second stages equal across rules",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Mistral-7B-v0.1: rescue_pts and unparsed_pct",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Llama-3.1-70B: file and sha256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Llama-3.1-70B: group label from name rule",
+   "ok": true,
+   "detail": "base"
+  },
+  {
+   "name": "Llama-3.1-70B: reported value",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Llama-3.1-70B: n_raw and n_unique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Llama-3.1-70B: exclusion split",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Llama-3.1-70B: strict counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 6283, \"validator\": 6283}"
+  },
+  {
+   "name": "Llama-3.1-70B: paper counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 6312, \"validator\": 6312}"
+  },
+  {
+   "name": "Llama-3.1-70B: code_l2 counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 6314, \"validator\": 6314}"
+  },
+  {
+   "name": "Llama-3.1-70B: code_l2_optcount counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 6314, \"validator\": 6314}"
+  },
+  {
+   "name": "Llama-3.1-70B: first and second stages equal across rules",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Llama-3.1-70B: rescue_pts and unparsed_pct",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Llama-3.1-8B: file and sha256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Llama-3.1-8B: group label from name rule",
+   "ok": true,
+   "detail": "base"
+  },
+  {
+   "name": "Llama-3.1-8B: reported value",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Llama-3.1-8B: n_raw and n_unique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Llama-3.1-8B: exclusion split",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Llama-3.1-8B: strict counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 4327, \"validator\": 4327}"
+  },
+  {
+   "name": "Llama-3.1-8B: paper counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 4403, \"validator\": 4403}"
+  },
+  {
+   "name": "Llama-3.1-8B: code_l2 counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 4390, \"validator\": 4390}"
+  },
+  {
+   "name": "Llama-3.1-8B: code_l2_optcount counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 4414, \"validator\": 4414}"
+  },
+  {
+   "name": "Llama-3.1-8B: first and second stages equal across rules",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Llama-3.1-8B: rescue_pts and unparsed_pct",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Llama-2-7B: file and sha256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Llama-2-7B: group label from name rule",
+   "ok": true,
+   "detail": "base"
+  },
+  {
+   "name": "Llama-2-7B: reported value",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Llama-2-7B: n_raw and n_unique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Llama-2-7B: exclusion split",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Llama-2-7B: strict counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 2207, \"validator\": 2207}"
+  },
+  {
+   "name": "Llama-2-7B: paper counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 2414, \"validator\": 2414}"
+  },
+  {
+   "name": "Llama-2-7B: code_l2 counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 2408, \"validator\": 2408}"
+  },
+  {
+   "name": "Llama-2-7B: code_l2_optcount counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 2431, \"validator\": 2431}"
+  },
+  {
+   "name": "Llama-2-7B: first and second stages equal across rules",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Llama-2-7B: rescue_pts and unparsed_pct",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Llama-2-13B: file and sha256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Llama-2-13B: group label from name rule",
+   "ok": true,
+   "detail": "base"
+  },
+  {
+   "name": "Llama-2-13B: reported value",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Llama-2-13B: n_raw and n_unique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Llama-2-13B: exclusion split",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Llama-2-13B: strict counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 2830, \"validator\": 2830}"
+  },
+  {
+   "name": "Llama-2-13B: paper counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 3014, \"validator\": 3014}"
+  },
+  {
+   "name": "Llama-2-13B: code_l2 counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 3028, \"validator\": 3028}"
+  },
+  {
+   "name": "Llama-2-13B: code_l2_optcount counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 3049, \"validator\": 3049}"
+  },
+  {
+   "name": "Llama-2-13B: first and second stages equal across rules",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Llama-2-13B: rescue_pts and unparsed_pct",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Mistral-7B-v0.2: file and sha256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Mistral-7B-v0.2: group label from name rule",
+   "ok": true,
+   "detail": "base"
+  },
+  {
+   "name": "Mistral-7B-v0.2: reported value",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Mistral-7B-v0.2: n_raw and n_unique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Mistral-7B-v0.2: exclusion split",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Mistral-7B-v0.2: strict counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 3510, \"validator\": 3510}"
+  },
+  {
+   "name": "Mistral-7B-v0.2: paper counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 3641, \"validator\": 3641}"
+  },
+  {
+   "name": "Mistral-7B-v0.2: code_l2 counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 3643, \"validator\": 3643}"
+  },
+  {
+   "name": "Mistral-7B-v0.2: code_l2_optcount counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 3637, \"validator\": 3637}"
+  },
+  {
+   "name": "Mistral-7B-v0.2: first and second stages equal across rules",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Mistral-7B-v0.2: rescue_pts and unparsed_pct",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Yi-6B: file and sha256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Yi-6B: group label from name rule",
+   "ok": true,
+   "detail": "base"
+  },
+  {
+   "name": "Yi-6B: reported value",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Yi-6B: n_raw and n_unique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Yi-6B: exclusion split",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Yi-6B: strict counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 3004, \"validator\": 3004}"
+  },
+  {
+   "name": "Yi-6B: paper counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 3175, \"validator\": 3175}"
+  },
+  {
+   "name": "Yi-6B: code_l2 counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 3181, \"validator\": 3181}"
+  },
+  {
+   "name": "Yi-6B: code_l2_optcount counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 3184, \"validator\": 3184}"
+  },
+  {
+   "name": "Yi-6B: first and second stages equal across rules",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Yi-6B: rescue_pts and unparsed_pct",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Llama-3.1-70B-Instruct: file and sha256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Llama-3.1-70B-Instruct: group label from name rule",
+   "ok": true,
+   "detail": "tuned"
+  },
+  {
+   "name": "Llama-3.1-70B-Instruct: reported value",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Llama-3.1-70B-Instruct: n_raw and n_unique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Llama-3.1-70B-Instruct: exclusion split",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Llama-3.1-70B-Instruct: strict counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 7530, \"validator\": 7530}"
+  },
+  {
+   "name": "Llama-3.1-70B-Instruct: paper counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 7553, \"validator\": 7553}"
+  },
+  {
+   "name": "Llama-3.1-70B-Instruct: code_l2 counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 7557, \"validator\": 7557}"
+  },
+  {
+   "name": "Llama-3.1-70B-Instruct: code_l2_optcount counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 7555, \"validator\": 7555}"
+  },
+  {
+   "name": "Llama-3.1-70B-Instruct: first and second stages equal across rules",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Llama-3.1-70B-Instruct: rescue_pts and unparsed_pct",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Llama-3.1-8B-Instruct: file and sha256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Llama-3.1-8B-Instruct: group label from name rule",
+   "ok": true,
+   "detail": "tuned"
+  },
+  {
+   "name": "Llama-3.1-8B-Instruct: reported value",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Llama-3.1-8B-Instruct: n_raw and n_unique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Llama-3.1-8B-Instruct: exclusion split",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Llama-3.1-8B-Instruct: strict counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 5217, \"validator\": 5217}"
+  },
+  {
+   "name": "Llama-3.1-8B-Instruct: paper counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 5306, \"validator\": 5306}"
+  },
+  {
+   "name": "Llama-3.1-8B-Instruct: code_l2 counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 5316, \"validator\": 5316}"
+  },
+  {
+   "name": "Llama-3.1-8B-Instruct: code_l2_optcount counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 5310, \"validator\": 5310}"
+  },
+  {
+   "name": "Llama-3.1-8B-Instruct: first and second stages equal across rules",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Llama-3.1-8B-Instruct: rescue_pts and unparsed_pct",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Mistral-7B-Instruct-v0.1: file and sha256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Mistral-7B-Instruct-v0.1: group label from name rule",
+   "ok": true,
+   "detail": "tuned"
+  },
+  {
+   "name": "Mistral-7B-Instruct-v0.1: reported value",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Mistral-7B-Instruct-v0.1: n_raw and n_unique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Mistral-7B-Instruct-v0.1: exclusion split",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Mistral-7B-Instruct-v0.1: strict counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 2906, \"validator\": 2906}"
+  },
+  {
+   "name": "Mistral-7B-Instruct-v0.1: paper counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 3081, \"validator\": 3081}"
+  },
+  {
+   "name": "Mistral-7B-Instruct-v0.1: code_l2 counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 3093, \"validator\": 3093}"
+  },
+  {
+   "name": "Mistral-7B-Instruct-v0.1: code_l2_optcount counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 3104, \"validator\": 3104}"
+  },
+  {
+   "name": "Mistral-7B-Instruct-v0.1: first and second stages equal across rules",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Mistral-7B-Instruct-v0.1: rescue_pts and unparsed_pct",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Mistral-7B-Instruct-v0.2: file and sha256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Mistral-7B-Instruct-v0.2: group label from name rule",
+   "ok": true,
+   "detail": "tuned"
+  },
+  {
+   "name": "Mistral-7B-Instruct-v0.2: reported value",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Mistral-7B-Instruct-v0.2: n_raw and n_unique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Mistral-7B-Instruct-v0.2: exclusion split",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Mistral-7B-Instruct-v0.2: strict counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 3461, \"validator\": 3461}"
+  },
+  {
+   "name": "Mistral-7B-Instruct-v0.2: paper counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 3668, \"validator\": 3668}"
+  },
+  {
+   "name": "Mistral-7B-Instruct-v0.2: code_l2 counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 3751, \"validator\": 3751}"
+  },
+  {
+   "name": "Mistral-7B-Instruct-v0.2: code_l2_optcount counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 3719, \"validator\": 3719}"
+  },
+  {
+   "name": "Mistral-7B-Instruct-v0.2: first and second stages equal across rules",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Mistral-7B-Instruct-v0.2: rescue_pts and unparsed_pct",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Qwen1.5-7B-Chat: file and sha256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Qwen1.5-7B-Chat: group label from name rule",
+   "ok": true,
+   "detail": "tuned"
+  },
+  {
+   "name": "Qwen1.5-7B-Chat: reported value",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Qwen1.5-7B-Chat: n_raw and n_unique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Qwen1.5-7B-Chat: exclusion split",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Qwen1.5-7B-Chat: strict counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 3256, \"validator\": 3256}"
+  },
+  {
+   "name": "Qwen1.5-7B-Chat: paper counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 3500, \"validator\": 3500}"
+  },
+  {
+   "name": "Qwen1.5-7B-Chat: code_l2 counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 3709, \"validator\": 3709}"
+  },
+  {
+   "name": "Qwen1.5-7B-Chat: code_l2_optcount counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 3712, \"validator\": 3712}"
+  },
+  {
+   "name": "Qwen1.5-7B-Chat: first and second stages equal across rules",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Qwen1.5-7B-Chat: rescue_pts and unparsed_pct",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Qwen1.5-14B-Chat: file and sha256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Qwen1.5-14B-Chat: group label from name rule",
+   "ok": true,
+   "detail": "tuned"
+  },
+  {
+   "name": "Qwen1.5-14B-Chat: reported value",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Qwen1.5-14B-Chat: n_raw and n_unique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Qwen1.5-14B-Chat: exclusion split",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Qwen1.5-14B-Chat: strict counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 4429, \"validator\": 4429}"
+  },
+  {
+   "name": "Qwen1.5-14B-Chat: paper counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 4633, \"validator\": 4633}"
+  },
+  {
+   "name": "Qwen1.5-14B-Chat: code_l2 counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 4659, \"validator\": 4659}"
+  },
+  {
+   "name": "Qwen1.5-14B-Chat: code_l2_optcount counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 4654, \"validator\": 4654}"
+  },
+  {
+   "name": "Qwen1.5-14B-Chat: first and second stages equal across rules",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Qwen1.5-14B-Chat: rescue_pts and unparsed_pct",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Yi-6B-Chat: file and sha256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Yi-6B-Chat: group label from name rule",
+   "ok": true,
+   "detail": "tuned"
+  },
+  {
+   "name": "Yi-6B-Chat: reported value",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Yi-6B-Chat: n_raw and n_unique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Yi-6B-Chat: exclusion split",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Yi-6B-Chat: strict counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 3226, \"validator\": 3226}"
+  },
+  {
+   "name": "Yi-6B-Chat: paper counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 3436, \"validator\": 3436}"
+  },
+  {
+   "name": "Yi-6B-Chat: code_l2 counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 3487, \"validator\": 3487}"
+  },
+  {
+   "name": "Yi-6B-Chat: code_l2_optcount counts recomputed",
+   "ok": true,
+   "detail": "{\"producer\": 3473, \"validator\": 3473}"
+  },
+  {
+   "name": "Yi-6B-Chat: first and second stages equal across rules",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Yi-6B-Chat: rescue_pts and unparsed_pct",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n_base and n_tuned",
+   "ok": true,
+   "detail": "13 base, 11 tuned"
+  },
+  {
+   "name": "excluded list",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "primary endpoint diff to 1e-9",
+   "ok": true,
+   "detail": "-0.790958"
+  },
+  {
+   "name": "group means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "permutation p within 0.003 of exact enumeration",
+   "ok": true,
+   "detail": "exact p greater 0.99419, p less 0.00585"
+  },
+  {
+   "name": "bootstrap interval within 0.1 points of independent bootstrap",
+   "ok": true,
+   "detail": "independent [-1.397, -0.214]"
+  },
+  {
+   "name": "verdict by the sealed rule",
+   "ok": true,
+   "detail": "inconclusive"
+  },
+  {
+   "name": "mechanism Spearman",
+   "ok": true,
+   "detail": "0.9565"
+  },
+  {
+   "name": "mean unparsed by group",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Table 2 count and pairs",
+   "ok": true,
+   "detail": "11 models"
+  },
+  {
+   "name": "Kendall tau paper vs Table 2",
+   "ok": true,
+   "detail": "0.9636"
+  },
+  {
+   "name": "max gap paper vs Table 2",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "order swaps strict vs code_l2",
+   "ok": true,
+   "detail": "4 of 55"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder two model records",
+   "rejected": true
+  },
+  {
+   "name": "reorder input rows of one file (reversed), recomputed",
+   "rejected": true
+  },
+  {
+   "name": "score change: one code_l2 correct count +1",
+   "rejected": true
+  },
+  {
+   "name": "score change: primary endpoint +0.01",
+   "rejected": true
+  },
+  {
+   "name": "membership change: drop one model",
+   "rejected": true
+  },
+  {
+   "name": "membership change: un-exclude the 12,187-row file",
+   "rejected": true
+  },
+  {
+   "name": "label flip: one tuned model to base",
+   "rejected": true
+  },
+  {
+   "name": "label flip: verdict changed",
+   "rejected": true
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": -0.7909580419580422,
+  "n_base": 13,
+  "n_tuned": 11,
+  "exact_permutation_p_greater": 0.9941946458217155,
+  "exact_permutation_p_less": 0.005848620912896051,
+  "independent_bootstrap_ci95": [
+   -1.3966643356643358,
+   -0.21390909090909083
+  ],
+  "per_model": {
+   "Llama-3-70B-Instruct": {
+    "rescue_pts": null,
+    "unparsed_pct": null
+   },
+   "Phi-3-mini-4k-instruct": {
+    "rescue_pts": 1.812,
+    "unparsed_pct": 15.293
+   },
+   "Mixtral-8x7B-Instruct-v0.1": {
+    "rescue_pts": 1.205,
+    "unparsed_pct": 11.852
+   },
+   "Qwen1.5-72B-Chat": {
+    "rescue_pts": 2.651,
+    "unparsed_pct": 17.952
+   },
+   "c4ai-command-r-v01": {
+    "rescue_pts": 2.019,
+    "unparsed_pct": 12.342
+   },
+   "Llama-3-70B": {
+    "rescue_pts": 0.748,
+    "unparsed_pct": 6.765
+   },
+   "Qwen1.5-110B": {
+    "rescue_pts": 0.674,
+    "unparsed_pct": 5.967
+   },
+   "Yi-34B": {
+    "rescue_pts": 0.948,
+    "unparsed_pct": 8.61
+   },
+   "Mixtral-8x7B-v0.1": {
+    "rescue_pts": 1.064,
+    "unparsed_pct": 10.048
+   },
+   "Llama-2-70B": {
+    "rescue_pts": 1.263,
+    "unparsed_pct": 12.001
+   },
+   "Gemma-7B": {
+    "rescue_pts": 1.447,
+    "unparsed_pct": 13.148
+   },
+   "Mistral-7B-v0.1": {
+    "rescue_pts": 1.18,
+    "unparsed_pct": 10.397
+   },
+   "Llama-3.1-70B": {
+    "rescue_pts": 0.258,
+    "unparsed_pct": 2.543
+   },
+   "Llama-3.1-8B": {
+    "rescue_pts": 0.524,
+    "unparsed_pct": 6.441
+   },
+   "Llama-2-7B": {
+    "rescue_pts": 1.67,
+    "unparsed_pct": 17.129
+   },
+   "Llama-2-13B": {
+    "rescue_pts": 1.645,
+    "unparsed_pct": 16.78
+   },
+   "Mistral-7B-v0.2": {
+    "rescue_pts": 1.106,
+    "unparsed_pct": 11.087
+   },
+   "Yi-6B": {
+    "rescue_pts": 1.471,
+    "unparsed_pct": 13.381
+   },
+   "Llama-3.1-70B-Instruct": {
+    "rescue_pts": 0.225,
+    "unparsed_pct": 2.103
+   },
+   "Llama-3.1-8B-Instruct": {
+    "rescue_pts": 0.823,
+    "unparsed_pct": 8.71
+   },
+   "Mistral-7B-Instruct-v0.1": {
+    "rescue_pts": 1.554,
+    "unparsed_pct": 15.484
+   },
+   "Mistral-7B-Instruct-v0.2": {
+    "rescue_pts": 2.41,
+    "unparsed_pct": 18.575
+   },
+   "Qwen1.5-7B-Chat": {
+    "rescue_pts": 3.765,
+    "unparsed_pct": 21.218
+   },
+   "Qwen1.5-14B-Chat": {
+    "rescue_pts": 1.912,
+    "unparsed_pct": 15.334
+   },
+   "Yi-6B-Chat": {
+    "rescue_pts": 2.169,
+    "unparsed_pct": 18.916
+   }
+  }
+ },
+ "notes": [
+  "Regex 2 and the last-letter rule are recomputed with linear-time equivalents; their equality with the repo patterns is checked on every row by the count comparison only, not row by row.",
+  "Table 2 reported values and the file-to-name table are read from src/cohort.py as literal data, not re-read from the paper PDF."
+ ]
+}

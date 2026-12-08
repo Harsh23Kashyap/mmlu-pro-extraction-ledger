@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <title>MMLU-Pro answer extraction ledger</title>
+  <meta name="description" content="How many MMLU-Pro accuracy points come from the answer extraction fallbacks, replayed from the released model outputs.">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <p class="kicker">Replay of released MMLU-Pro outputs</p>
+    <button id="theme" type="button" aria-pressed="false">Dark page</button>
+  </header>
+  <main id="main">
+    <p id="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
+    <div id="error" hidden>
+      <p>The saved results could not be loaded. The file data.json did not arrive or did not have the expected shape.</p>
+      <button id="retry" type="button">Retry</button>
+    </div>
+    <div id="app" hidden>
+      <section class="lead" aria-labelledby="question">
+        <div class="lead-text">
+          <h1 id="question">When a model never writes "the answer is (X)", who picks its answer?</h1>
+          <p>MMLU-Pro grades a chain-of-thought completion by searching it for a letter from A to J. The paper states two regexes and then a random letter. The released code adds a third step, the last standalone letter in the text. Rows that no regex matches still get a letter, and some of those letters are right.</p>
+          <h2 class="h-small">What the paper showed, and our replay of its files</h2>
+          <p>MMLU-Pro rebuilds MMLU with ten options per question and more reasoning items, and Table 2 ranks models by 5-shot chain-of-thought accuracy. We replayed its released prediction files: on a 3-model development slice the paper's rule gave GPT-4o 72.532 against 72.6 in Table 2, a gap within 0.2 points.</p>
+          <h2 class="h-small">What our extension found, 24 open-weight models</h2>
+          <p class="finding">The fallbacks added 1.077 points to 13 base models and 1.868 points to 11 tuned models. We predicted base models would gain at least 0.8 points more; the difference went the other way, -0.791 points (95% interval -1.368 to -0.223), so the sealed verdict is inconclusive.</p>
+          <p class="control">Control: the strict rule on the same rows of the same files, where unparsed rows count as wrong. Only the extraction differs.</p>
+          <p><a class="action" href="#ledger-tool">Open one model's ledger</a></p>
+        </div>
+        <figure class="lead-figure" aria-labelledby="lead-cap">
+          <figcaption id="lead-cap">Saved example: <span id="lead-model"></span>, code level 2 rule, every row of the released file</figcaption>
+          <div id="lead-ledger"></div>
+        </figure>
+      </section>
+
+      <section class="tool" id="ledger-tool" aria-labelledby="tool-h">
+        <h2 id="tool-h">Application: one model's extraction ledger</h2>
+        <p class="muted">Pick a model from the released files, pick a grading rule, compare with a second model, then export the counts. The export carries the data hash and claim ids, and website/tools/check_export.py checks it against data.json.</p>
+        <div class="controls">
+          <label for="model">Model</label>
+          <select id="model"></select>
+          <label for="compare">Compare with</label>
+          <select id="compare"></select>
+        </div>
+        <div class="rules" role="group" aria-label="Grading rule">
+          <button type="button" data-rule="strict" aria-pressed="false">Strict: two regexes, unparsed rows wrong</button>
+          <button type="button" data-rule="paper" aria-pressed="false">Paper: two regexes, then a random letter</button>
+          <button type="button" data-rule="code_l2" aria-pressed="true">Code level 2: two regexes, last letter, then random</button>
+        </div>
+        <div class="ledgers stack-grid">
+          <div class="ledger-card" id="card-a"></div>
+          <div class="ledger-card" id="card-b"></div>
+        </div>
+        <div class="stepper">
+          <button id="play" type="button">Play the four stages</button>
+          <button id="prev" type="button">Previous stage</button>
+          <button id="next" type="button">Next stage</button>
+          <p id="playstate" aria-live="polite">paused</p>
+          <p id="stage-note" class="muted" aria-live="polite"></p>
+        </div>
+        <p><button id="export" type="button">Export these two ledgers as JSON</button></p>
+        <p class="muted">This page shows counts only. No model completion text is displayed, so nothing needed redacting.</p>
+      </section>
+
+      <section class="chart" aria-labelledby="chart-h">
+        <h2 id="chart-h">Measured: unparsed rate against rescue share, 24 open-weight models</h2>
+        <p class="muted">Rescue share is code level 2 accuracy minus strict accuracy, in points. Filled circles are base models, open squares tuned models. Spearman correlation across the 24 models is 0.957.</p>
+        <div class="scroll-region" role="region" aria-label="Scatter chart, scrolls sideways when narrow" tabindex="0">
+          <div id="scatter"></div>
+        </div>
+      </section>
+
+      <section class="details" aria-labelledby="more-h">
+        <h2 id="more-h">The paper and our study in detail</h2>
+        <details>
+          <summary>The paper: what it set out to do and its method</summary>
+          <p>MMLU-Pro (Wang et al., 2024, arXiv 2406.01574) aims to separate strong models that MMLU no longer separates. It filters out questions that small models already answer, raises the option count to ten with generated distractors, and has experts review the result. Models are prompted with 5-shot chain of thought and the answer letter is pulled out of the completion with regexes.</p>
+        </details>
+        <details>
+          <summary>Reproduction: released files scored with the paper's rule</summary>
+          <p>Development slice, 3 models, scored before the protocol was sealed: GPT-4o 72.532, Llama-3-8B-Instruct 40.800 and Llama-3-8B 35.214, against Table 2 values of 72.6, 41.0 and 35.4. The largest gap is 0.2 points against a 1.0 point tolerance.</p>
+          <p>All 11 cohort models that appear in Table 2: Kendall tau 0.964 between our paper-rule scores and Table 2, and 9 of 11 within 0.2 points.</p>
+          <p>Two models differ more in this setup: Qwen1.5-72B-Chat scored 48.903 against 52.6, and Phi-3-mini-4k-instruct 43.160 against 45.7. The released file or the extraction used for Table 2 may differ from what we scored; we did not find the cause.</p>
+        </details>
+        <details>
+          <summary>Extension: base against tuned models, fallback minus strict</summary>
+          <p>Across 13 base and 11 tuned open-weight models, the fallback rules added 1.077 points on average to base models and 1.868 points to tuned models. Base minus tuned was -0.791 points (95% bootstrap interval -1.368 to -0.223), the opposite of the predicted +0.8. One-sided permutation p was 0.994 for base larger and 0.0058 for tuned larger.</p>
+          <p>The premise was reversed too: mean unparsed rate was 10.33% in base models and 14.34% in tuned models. Rescue share ranged from 0.258 to 1.670 points in base models and 0.225 to 3.765 points in tuned models.</p>
+          <p>The precision floor set before the run was 0.81 points, so a gap of this size sits at the edge of what 13 against 11 models can resolve.</p>
+        </details>
+        <details>
+          <summary>Checks on our numbers</summary>
+          <p>An independent validator passed 308 of 308 checks and rejected 8 of 8 planted corruptions, with its own bootstrap interval of -1.397 to -0.214. A clean rerun into a fresh directory matched 1,396 of 1,396 compared fields.</p>
+          <p>The first primary attempt was killed by our 3,000 s wrapper timeout after 18 of 25 models; the second ran to completion in 2,480 s. Llama-3-70B-Instruct was excluded because its file holds 12,187 unique questions instead of 12,032.</p>
+        </details>
+        <details>
+          <summary>Limits</summary>
+          <p>Model families appear in both groups and are not modelled, so the models are not independent draws. Random fallbacks use our own seed; the paper states none. The result covers extraction accounting of released open-weight outputs at one commit, not API models, other prompts or other shot counts.</p>
+        </details>
+        <details>
+          <summary>Evidence labels and sources</summary>
+          <p>Every number on this page is a released-output replay unless marked otherwise, and each comes from the study's claims file (claim ids C1 to C15). No model output was generated for this study.</p>
+          <p>Paper: <a href="https://arxiv.org/abs/2406.01574">MMLU-Pro, arXiv 2406.01574</a>. Code and released predictions: <a href="https://github.com/TIGER-AI-Lab/MMLU-Pro">TIGER-AI-Lab/MMLU-Pro</a> (Apache-2.0). Dataset: <a href="https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro">TIGER-Lab/MMLU-Pro</a> (MIT).</p>
+        </details>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <p>Built by Harsh Kashyap.</p>
+    <p>An independent study of MMLU-Pro: A More Robust and Challenging Multi-Task Language Understanding Benchmark; not affiliated with or endorsed by its authors.</p>
+  </footer>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
